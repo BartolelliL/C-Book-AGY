@@ -1,0 +1,20 @@
+{
+  "titolo": "C - Il linguaggio di programmazione",
+  "sottotitolo": "Dalle basi alla piena autonomia in C23: memoria, strutture dati dinamiche e librerie modulari",
+  "descrizione": "Pensato per studenti di 16-18 anni che partono da zero e per i docenti che cercano un percorso graduale, questo libro guida il lettore lungo 26 capitoli fino alla piena autonomia in C secondo lo standard C23, su qualunque sistema operativo. Ogni capitolo definisce prerequisiti e obiettivi, partendo dalla compilazione da riga di comando e dalle basi del linguaggio: variabili, tipi, espressioni, decisioni, cicli, lettura da tastiera con fgets e sscanf, funzioni, array e stringhe. Prosegue con puntatori, memoria dinamica sullo heap, diagnostica con i sanitizer, strutture, enumerazioni e dati a basso livello. I capitoli successivi approfondiscono puntatori avanzati, programmazione generica, puntatori a funzione, strutture dati dinamiche (liste, pile, code, alberi e tabelle hash) con regole di possesso della memoria, programmi su più file con compilazione separata e tipi opachi, file di testo e binari, gestione degli errori, allocatori ad arena, a pool e con lista libera, algoritmi su alberi e grafi, prestazioni e test automatici, fino al progetto finale: un interprete per un piccolo linguaggio.",
+  "parole_chiave": [
+    "C",
+    "programmazione",
+    "C23",
+    "puntatori",
+    "memoria dinamica",
+    "strutture dati",
+    "tabelle hash",
+    "programmazione generica",
+    "compilazione separata",
+    "algoritmi",
+    "interprete"
+  ],
+  "livello": "dal principiante assoluto all'autonomia in C",
+  "requisiti_software": "un compilatore C con supporto allo standard C23 (per esempio GCC 14 o successivo, Clang 18 o successivo) e un editor di testo o un IDE a scelta"
+}
